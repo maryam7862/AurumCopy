@@ -323,3 +323,6 @@ you chose. The project's secret AI key is kept in a private `.env` file
 that never gets uploaded anywhere public. This setup shows three key
 generative AI skills in action: building a prompt dynamically, tuning the
 AI's generation settings, and generating real text on demand.
+
+
+You can visit the Website https://aurum-copy-52gh-jkuvidbeb-maryam-saleem-s-projects.vercel.app/ here
